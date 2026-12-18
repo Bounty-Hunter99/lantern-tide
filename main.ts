@@ -22,7 +22,11 @@ import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
 const lanternTideEntryTitle = 'Lantern Tide — Duel of Rival Light Keepers · 5 Harbors · Chain the Light';
+const lanternTidePromise = 'Chain Lantern into Tide into Storm while the tide moves every number.';
+const lanternTideCampaign = 'Five harbors of named rival keepers, then the Rival Light mirror duel.';
 console.log(`Handing in ${lanternTideEntryTitle}`);
+console.log(lanternTidePromise);
+console.log(lanternTideCampaign);
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
